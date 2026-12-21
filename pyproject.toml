@@ -1,0 +1,10 @@
+[project]
+name = "smart-desk"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "paho-mqtt>=2.2.0",
+]
+
+[tool.uv.workspace]
+members = []
