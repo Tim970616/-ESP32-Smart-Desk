@@ -1,0 +1,73 @@
+[
+    {
+        "id": "373b78e286d696fe",
+        "type": "ui_chart",
+        "z": "c924a2947fbf0b10",
+        "name": "",
+        "group": "16bb36320aba1c43",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "label": "dis-chart",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 840,
+        "y": 640,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "16bb36320aba1c43",
+        "type": "ui_group",
+        "name": "temp",
+        "tab": "76fd7a73afb21b9c",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "76fd7a73afb21b9c",
+        "type": "ui_tab",
+        "name": "ESP32-DHT22",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "0ac692913d0ee3c9",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
